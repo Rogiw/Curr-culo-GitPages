@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>Wigor Rodrigues | Resume</title>
+    <title>Wigor Rodrigues | Currículo Vitae / Resume</title>
 </head>
 
 <body>
@@ -13,293 +13,484 @@
         <nav class="nav-container">
             <div class="nav-brand">
                 <h1>Wigor Rodrigues</h1>
-                <p>Junior Python Developer | Backend, Automation and Scientific Computing</p>
-
+                <p data-lang="pt">Estágio em Química, Mineração, Laboratório ou Programação</p>
+                <p data-lang="en" hidden>Internship in Chemistry, Mining, Laboratory or Programming</p>
             </div>
             <ul class="nav-links">
                 <li><a href="#profile" class="profile-btn">
                         <img src="Eu.png" alt="Profile" class="profile-img">
-                        <p>Profile</p>
-                    </a>
-                </li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                        <span data-lang="pt">Perfil</span>
+                        <span data-lang="en" hidden>Profile</span>
+                    </a></li>
+                <li><a href="#about" data-lang="pt">Currículo</a><a href="#about" data-lang="en" hidden>Resume</a></li>
+                <li><a href="#contact" data-lang="pt">Contato</a><a href="#contact" data-lang="en" hidden>Contact</a></li>
             </ul>
+            <div class="lang-switch" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" data-set-lang="pt">PT</button>
+                <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+            </div>
         </nav>
     </header>
+
     <div class="container">
         <aside class="sidebar">
-            <section id="profile">
+            <section id="profile" class="profile-card">
                 <figure>
-                    <img src="Eu.png" class="side-img">
+                    <img src="Eu.png" alt="Wigor Rodrigues" class="side-img">
                     <figcaption>Wigor Rodrigues</figcaption>
                 </figure>
-                <h2>Profile</h2>
-                <p>I am a Technological Chemistry undergraduate at <abbr
-                        title="Universidade Federal de Minas Gerais">UFMG</abbr> focused on Python development,
-                    backend fundamentals, automation, and scientific computing. I combine programming practice with a
-                    strong academic foundation in chemistry, mathematics, physics, and analytical problem-solving.</p>
-                <ul>
-                    <li><a href="https://wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Personal
-                            Website</a></li>
-                    <li><a href="https://resume.wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Resume
-                            Link</a></li>
-                    <li><a href="https://www.linkedin.com/in/wigorrodrigues" target="_blank"
-                            rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://roadmap.sh/u/thewhite" target="_blank" rel="noopener noreferrer">Roadmap
-                            Profile</a></li>
 
-                </ul>
-            </section>
-            <section>
-                <h2>Skills</h2>
-                <p>Technical foundation for junior Python roles, strengthened by scientific training, analytical
-                    thinking, and practical experience with structured technical routines.</p>
-                <ul>
-                    <li>Python for automation, web scraping, backend tasks, and data handling</li>
-                    <li>Scientific Python ecosystem: NumPy, Pandas, Matplotlib, and SciPy fundamentals</li>
-                    <li>FastAPI fundamentals and backend project structuring</li>
-                    <li>REST APIs, HTTP requests, JSON handling, and systems integration</li>
-                    <li>Web scraping workflows with structured data extraction</li>
-                    <li>Programming logic, algorithms, data structures, and OOP</li>
-                    <li>Git, GitHub, version control, and project documentation</li>
-                    <li>Linux usage, terminal workflow, and environment setup</li>
-                    <li>HTML5, CSS3, and JavaScript for full stack foundations</li>
-                    <li>Data analysis, interpretation, visualization, and scientific computing with Python</li>
-                    <li>Chemical analysis techniques and laboratory routines</li>
-                    <li>Laboratory instrumentation: UV-Vis, IR, NMR, GC, and GC-MS</li>
-                    <li>Good Laboratory Practices (GLP) and chemical safety</li>
+                <div class="resume-panel" data-lang="pt">
+                    <h2>Perfil</h2>
+                    <p>
+                        Estudante de Química Tecnológica na UFMG, técnico em Química certificado e desenvolvedor
+                        Python em formação. Busco estágio onde eu possa unir raciocínio analítico, disciplina
+                        laboratorial, automação, backend e aprendizado rápido.
+                    </p>
+                    <ul class="compact-list">
+                        <li>Base forte em química, matemática, física e análise de dados</li>
+                        <li>Python, APIs, automação, web scraping e fundamentos de backend</li>
+                        <li>Interesse em química, mineração, controle de qualidade, dados e programação</li>
+                    </ul>
+                </div>
 
+                <div class="resume-panel" data-lang="en" hidden>
+                    <h2>Profile</h2>
+                    <p>
+                        Technological Chemistry undergraduate at UFMG, certified Chemical Technician and Python
+                        developer in training. I am looking for an internship where I can combine analytical thinking,
+                        laboratory discipline, automation, backend foundations and fast learning.
+                    </p>
+                    <ul class="compact-list">
+                        <li>Strong base in chemistry, mathematics, physics and data analysis</li>
+                        <li>Python, APIs, automation, web scraping and backend fundamentals</li>
+                        <li>Interest in chemistry, mining, quality control, data and programming roles</li>
+                    </ul>
+                </div>
 
-                </ul>
-            </section>
-            <section>
-                <h2>Languages</h2>
-                <ul>
-                    <li>Portuguese (Native)</li>
-                    <li>English (Intermediate)</li>
-                </ul>
-            </section>
-            <section>
+                <div class="links-block">
+                    <h2 data-lang="pt">Links</h2>
+                    <h2 data-lang="en" hidden>Links</h2>
+                    <ul>
+                        <li><a href="https://wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Website</a></li>
+                        <li><a href="https://resume.wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Resume Link</a></li>
+                        <li><a href="https://www.linkedin.com/in/wigorrodrigues" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/Rogiw" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://roadmap.sh/u/thewhite" target="_blank" rel="noopener noreferrer">Roadmap.sh</a></li>
+                    </ul>
+                </div>
 
+                <div class="resume-panel" data-lang="pt">
+                    <h2>Competências</h2>
+                    <ul>
+                        <li>Python, JavaScript, HTML, CSS e lógica de programação</li>
+                        <li>FastAPI, APIs REST, requests HTTP, JSON e organização modular</li>
+                        <li>Automação, scraping, tratamento de dados e depuração</li>
+                        <li>NumPy, pandas, visualização de dados e computação científica</li>
+                        <li>Linux, Git, GitHub, terminal e rotinas de ambiente</li>
+                        <li>BPL, preparo de soluções, titulação, diluição e registro em LIMS</li>
+                    </ul>
+                </div>
+
+                <div class="resume-panel" data-lang="en" hidden>
+                    <h2>Core Skills</h2>
+                    <ul>
+                        <li>Python, JavaScript, HTML, CSS and programming logic</li>
+                        <li>FastAPI, REST APIs, HTTP requests, JSON and modular organization</li>
+                        <li>Automation, scraping, data handling and debugging</li>
+                        <li>NumPy, pandas, data visualization and scientific computing</li>
+                        <li>Linux, Git, GitHub, terminal workflow and environment setup</li>
+                        <li>GLP, solution preparation, titration, dilution and LIMS records</li>
+                    </ul>
+                </div>
+
+                <div class="resume-panel" data-lang="pt">
+                    <h2>Idiomas</h2>
+                    <ul>
+                        <li>Português: nativo</li>
+                        <li>Inglês: intermediário a avançado (B2), leitura técnica sólida e evolução da fluência</li>
+                    </ul>
+                </div>
+
+                <div class="resume-panel" data-lang="en" hidden>
+                    <h2>Languages</h2>
+                    <ul>
+                        <li>Portuguese: native</li>
+                        <li>English: upper-intermediate (B2), strong technical reading and improving fluency</li>
+                    </ul>
+                </div>
             </section>
         </aside>
-        <main class="main-content ">
-            <div id="about" class="about ">
-                <section id="summary">
-                    <h2>Professional Summary</h2>
-                    <article>
-                        <p>Junior Python developer in training and Technological Chemistry undergraduate at UFMG, with
-                            practical experience in scientific analysis and a strong analytical background. I build
-                            personal projects involving Python, backend organization, automation, web scraping, APIs,
-                            and data handling.</p>
-                        <p>I am looking for a junior Python developer opportunity where I can contribute with clean
-                            logic, curiosity, discipline, and the ability to learn quickly. My scientific background
-                            helps me approach software problems with precision, documentation habits, and attention to
-                            reliable results.</p>
-                    </article>
-                </section>
-                <section id="experience">
-                    <h2>Experience</h2>
 
-                    <article>
-                        <h3>Sample Preparation and Analysis Intern</h3>
-                        <p><em>SGS Geosol</em></p>
-                        <span>Sep 2023 - Sep 2025</span>
-                        <ul>
-                            <li>Worked in a modern laboratory for sample preparation and analysis.</li>
-                            <li>Performed glassware preparation, weighing, digestion, dilution, and titration of
-                                samples.</li>
-                            <li>Used CCLAS - LIMS management software for process tracking and data registration.</li>
-                            <li>Strengthened analytical reasoning, accuracy, and structured problem-solving in a
-                                technical environment.</li>
-                        </ul>
-                    </article>
+        <main class="main-content">
+            <div id="about" class="about">
+                <div class="resume-panel" data-lang="pt">
+                    <section class="hero-section">
+                        <span class="eyebrow">Currículo Vitae</span>
+                        <h2>Wigor Rodrigues</h2>
+                        <p class="hero-text">
+                            Estudante de Química Tecnológica na UFMG com experiência em laboratório, controle de
+                            qualidade, preparo e análise de amostras, além de formação prática em Python, automação,
+                            backend, scraping e computação científica. Estou buscando estágio em química, mineração,
+                            laboratório, qualidade, dados ou programação, com abertura para vagas presenciais, híbridas
+                            ou remotas.
+                        </p>
+                    </section>
 
-                    <article>
-                        <h3>Quality Control Intern</h3>
-                        <p><em>EasyIce</em></p>
-                        <span>Jul 2023 - Aug 2023</span>
-                        <ul>
-                            <li>Performed physicochemical analyses to ensure product compliance.</li>
-                            <li>Prepared chemical solutions, recorded results, and supported non-conformity
-                                identification.</li>
-                            <li>Followed Good Laboratory Practices (GLP) and safety standards.</li>
-                            <li>Developed consistency in data interpretation and quality-focused execution.</li>
-                        </ul>
-                    </article>
+                    <section>
+                        <h2>Objetivo Profissional</h2>
+                        <article>
+                            <p>
+                                Atuar em estágio onde eu possa contribuir com organização, análise técnica,
+                                responsabilidade com processo e aprendizado acelerado. Tenho interesse especial em
+                                oportunidades de química analítica, mineração, preparo de amostras, controle de
+                                qualidade, automação de rotinas, análise de dados e desenvolvimento Python/backend.
+                            </p>
+                        </article>
+                    </section>
 
-                </section>
-                <section id="education">
-                    <h2>Education</h2>
+                    <section id="experience">
+                        <h2>Experiência</h2>
 
-                    <article>
-                        <h3>Bachelor's Degree in Technological Chemistry</h3>
-                        <p><em>Federal University of Minas Gerais (UFMG)</em></p>
-                        <span>2023 - Present</span>
-                        <p><strong>Relevant coursework:</strong></p>
-                        <ul>
-                            <li>analytic geometry and linear algebra</li>
-                            <li>Statistics and Probability</li>
-                            <li>Differential and Integral Calculus</li>
-                            <li>Differential Equations</li>
-                            <li>Structure of Matter</li>
-                            <li>Physics (Mechanics, Electromagnetism, and Waves)</li>
-                            <li>Academic foundation aligned with computational modeling, analytical reasoning, and
-                                scientific problem-solving.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>High School Diploma</h3>
-                        <p><em>José Gabriel de Oliveira School</em></p>
-                        <span>2018 - 2020</span>
-                    </article>
+                        <article>
+                            <h3>Estagiário de Preparo e Análise de Amostras</h3>
+                            <p><em>SGS Geosol</em></p>
+                            <span>set 2023 - set 2025</span>
+                            <ul>
+                                <li>Atuação em laboratório de preparo e análise de amostras em rotina técnica estruturada.</li>
+                                <li>Execução de pesagem, digestão, diluição, titulação, preparo de vidrarias e apoio analítico.</li>
+                                <li>Registro de processos e dados em sistema CCLAS/LIMS.</li>
+                                <li>Desenvolvimento de precisão operacional, disciplina de processo e raciocínio analítico.</li>
+                            </ul>
+                        </article>
 
+                        <article>
+                            <h3>Estagiário de Controle de Qualidade</h3>
+                            <p><em>EasyIce</em></p>
+                            <span>jul 2023 - ago 2023</span>
+                            <ul>
+                                <li>Realização de análises físico-químicas para verificação de conformidade de produtos.</li>
+                                <li>Preparo de soluções químicas, registro de resultados e apoio na identificação de não conformidades.</li>
+                                <li>Aplicação de Boas Práticas de Laboratório e normas de segurança.</li>
+                            </ul>
+                        </article>
 
+                        <article>
+                            <h3>Assistente de Design Gráfico</h3>
+                            <p><em>Criativa Digital</em></p>
+                            <span>jan 2023 - jun 2023</span>
+                            <ul>
+                                <li>Apoio na criação de layouts, banners, logotipos e materiais visuais.</li>
+                                <li>Uso de CorelDRAW e suporte operacional em atendimento e organização de demandas.</li>
+                                <li>Experiência complementar em comunicação visual, atenção a detalhe e execução orientada por prazo.</li>
+                            </ul>
+                        </article>
+                    </section>
 
+                    <section id="education">
+                        <h2>Formação</h2>
 
-                </section>
-                <section id="projects">
-                    <h2>Relevant Projects</h2>
-                    <article>
-                        <h3>Personal Portfolio and Resume Website</h3>
-                        <ul>
-                            <li>Published a personal website and online resume to present projects, professional links,
-                                and technical learning path.</li>
-                            <li>Built and maintained the page structure using HTML, CSS, JavaScript, Git, and GitHub
-                                Pages.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Full Stack Web Projects</h3>
-                        <ul>
-                            <li>Developed complete applications with frontend and backend components.</li>
-                            <li>Practiced code organization, reusable structure, responsive interfaces, and basic
-                                backend integration concepts.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Python Scraping and Automation System</h3>
-                        <ul>
-                            <li>Built automated data collection workflows using Python, HTTP requests, browser
-                                automation concepts, and structured parsing.</li>
-                            <li>Processed and integrated information through backend-oriented structures, including a
-                                FastAPI-based organization style.</li>
-                            <li>Practiced debugging, error handling, modularization, and data persistence concerns.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Applied Study in Computational Quantum Chemistry (DFT)</h3>
-                        <ul>
-                            <li>Reproduced guided quantum chemistry notebooks using Python in Google Colab.</li>
-                            <li>Executed introductory Density Functional Theory (DFT) routines, including SCF,
-                                geometry optimization, and vibrational analysis.</li>
-                            <li>Manipulated molecular structures for simulation and interpreted computational
-                                physicochemical results.</li>
-                            <li>Strengthened practical understanding of quantum chemistry concepts through open
-                                scientific computing materials.</li>
-                        </ul>
-                    </article>
-                </section>
-                <section class="certifications">
-                    <h2>Certifications and Courses</h2>
-                    <article>
-                        <h3>Chemical Technician - Certification through Proficiency Examination (CRQ)</h3>
-                        <p><em>Starbrasil</em></p>
-                        <span>2025 - Completed</span>
-                    </article>
-                    <article>
-                        <h3>Responsive Web Design</h3>
-                        <p><em>FreeCodeCamp</em></p>
-                        <span>2024 - 2025</span>
-                    </article>
-                    <article>
-                        <h3>Full Stack Developer Curriculum</h3>
-                        <p><em>FreeCodeCamp</em></p>
-                        <span>In progress</span>
-                        <ul>
-                            <li>Studying HTML, CSS, JavaScript, frontend development, backend fundamentals, APIs, and
-                                full stack project practices.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Data Analysis with Python</h3>
-                        <p><em>TIC em Trilhas</em></p>
-                        <span>Completed</span>
-                        <ul>
-                            <li>Studied Python applied to data analysis, including NumPy, Pandas, data manipulation,
-                                interpretation, visualization, and analytical workflows.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Introduction to Quantum Chemistry</h3>
-                        <p><em>TIC em Trilhas</em></p>
-                        <span>Completed</span>
-                        <ul>
-                            <li>Studied foundational quantum chemistry concepts connected to molecular structure,
-                                electronic behavior, computational chemistry, and scientific modeling.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Introduction to Python for Chemistry</h3>
-                        <p><em>Chemistry with Code</em></p>
-                        <span> 2025</span>
-                    </article>
-                    <article>
-                        <h3>Backend, Python, and Computer Science Roadmaps</h3>
-                        <p><em>Roadmap.sh and independent study</em></p>
-                        <span>In progress</span>
-                        <ul>
-                            <li>Python fundamentals, OOP, data structures, algorithms, Git, Linux, APIs, backend
-                                development, and software engineering practices.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Scientific Computing and Computational Chemistry with Python</h3>
-                        <p><em>Independent study and open educational materials</em></p>
-                        <span>In progress</span>
-                        <ul>
-                            <li>Python notebooks, NumPy, SciPy, Matplotlib, numerical reasoning, molecular simulation
-                                concepts, DFT routines, and interpretation of computational results.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Basic Computing Course</h3>
-                        <p><em>PowerPoint Escola de Informática</em></p>
-                        <span>2015 - Completed</span>
-                    </article>
-                </section>
-                <section id="highlights">
-                    <h2>Strengths for Junior Python Roles</h2>
-                    <article>
-                        <ul>
-                            <li>Strong foundation in mathematics, physics, chemistry, and analytical reasoning.</li>
-                            <li>Practical study with Python, backend logic, automation, APIs, and data workflows.</li>
-                            <li>Experience turning complex technical procedures into organized, repeatable processes.</li>
-                            <li>Exposure to computational simulation, scientific computing, and quantum chemistry
-                                concepts.</li>
-                            <li>Intermediate English for reading technical documentation and code.</li>
-                            <li>Focused on continuous learning, professional growth, and real-world software
-                                development practice.</li>
-                        </ul>
-                    </article>
-                </section>
+                        <article>
+                            <h3>Bacharelado em Química Tecnológica</h3>
+                            <p><em>Universidade Federal de Minas Gerais (UFMG)</em></p>
+                            <span>2023 - atual</span>
+                            <ul>
+                                <li>Base acadêmica em química, físico-química, estatística, cálculo, física e modelagem científica.</li>
+                                <li>Formação alinhada a análise técnica, resolução de problemas e interpretação de dados.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Técnico em Química</h3>
+                            <p><em>Starbrasil - certificação por prova de aferição de capacidades (CRQ)</em></p>
+                            <span>2025 - concluído</span>
+                        </article>
+
+                        <article>
+                            <h3>Ensino Médio</h3>
+                            <p><em>Escola José Gabriel de Oliveira</em></p>
+                            <span>2018 - 2020</span>
+                        </article>
+                    </section>
+
+                    <section id="projects">
+                        <h2>Projetos Relevantes</h2>
+
+                        <article>
+                            <h3>Portfólio e Currículo Online</h3>
+                            <ul>
+                                <li>Construção e manutenção do site pessoal para apresentar perfil, links, experiência e projetos.</li>
+                                <li>Uso de HTML, CSS, JavaScript e GitHub Pages para publicação e evolução contínua.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Sistema de Web Scraping, Automação e Backend em Python</h3>
+                            <ul>
+                                <li>Desenvolvimento de fluxos de coleta de dados com requests HTTP, parsing, persistência e organização por módulos.</li>
+                                <li>Prática com tratamento de erros, cookies/sessões, integração de dados e estrutura inspirada em backend com FastAPI.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Projetos Full Stack e APIs</h3>
+                            <ul>
+                                <li>Aplicações combinando frontend, backend, consumo de APIs, lógica de interface e organização de código.</li>
+                                <li>Estudos com deploy em ambiente Linux/VM, integração entre camadas e fluxo de desenvolvimento web.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Estudos Aplicados em Química Computacional e Computação Científica</h3>
+                            <ul>
+                                <li>Reprodução de notebooks em Python com foco em química quântica introdutória, DFT, SCF e análise vibracional.</li>
+                                <li>Uso de Google Colab, NumPy, SciPy, Matplotlib e interpretação de resultados físico-químicos.</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section class="certifications">
+                        <h2>Cursos e Formação Complementar</h2>
+
+                        <article>
+                            <h3>Cursos concluídos</h3>
+                            <ul>
+                                <li>Responsive Web Design - freeCodeCamp</li>
+                                <li>Análise de Dados com Python - TIC em Trilhas</li>
+                                <li>Introdução à Computação Quântica - TIC em Trilhas</li>
+                                <li>Introdução ao Python para Química - Chemistry with Code</li>
+                                <li>Curso Básico de Informática - PowerPoint Escola de Informática</li>
+                                <li>Nivelamento - Hackers do Bem</li>
+                                <li>Instrutor Autônomo</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Em andamento e trilhas atuais</h3>
+                            <ul>
+                                <li>Full Stack Developer Curriculum - freeCodeCamp</li>
+                                <li>Complete PostgreSQL Course! Updated v2026! - Udemy</li>
+                                <li>TensorFlow for Deep Learning Bootcamp - Udemy</li>
+                                <li>Aprenda Tudo sobre Linux! Completo e Atualizado v2026! - Udemy</li>
+                                <li>Expressões Regulares com Python 3 - Udemy</li>
+                                <li>Hacker Ético Profissional com Kali Linux v2026 - Udemy</li>
+                                <li>Pentest e Hacking em Sites e Aplicações Web do ZERO - Udemy</li>
+                                <li>Web Security &amp; Bug Bounty: Learn Penetration Testing - Udemy</li>
+                                <li>Virtualização: Crie Labs Virtuais de Hacking e Cybersecurity - Udemy</li>
+                                <li>Complete Ethical Hacking Bootcamp - Udemy</li>
+                                <li>Wireshark na Prática: Analisando Ataques na Rede - Udemy</li>
+                                <li>Arduino for Beginners - Udemy</li>
+                                <li>Raspberry Pi for Beginners - Udemy</li>
+                                <li>Roadmaps de backend, Python e ciência da computação - Roadmap.sh e estudo independente</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section id="highlights">
+                        <h2>Diferenciais</h2>
+                        <article>
+                            <ul>
+                                <li>Capacidade de transitar entre contexto laboratorial/técnico e contexto computacional.</li>
+                                <li>Boa leitura de documentação técnica em inglês e rotina de estudo contínuo.</li>
+                                <li>Vivência com processos, registros, controle de qualidade e atenção a confiabilidade.</li>
+                                <li>Perfil analítico, autodidata, disciplinado e orientado a melhoria constante.</li>
+                            </ul>
+                        </article>
+                    </section>
+                </div>
+
+                <div class="resume-panel" data-lang="en" hidden>
+                    <section class="hero-section">
+                        <span class="eyebrow">Resume</span>
+                        <h2>Wigor Rodrigues</h2>
+                        <p class="hero-text">
+                            Technological Chemistry undergraduate at UFMG with laboratory, quality control, sample
+                            preparation and sample analysis experience, combined with practical training in Python,
+                            automation, backend, scraping and scientific computing. I am currently looking for an
+                            internship in chemistry, mining, laboratory operations, quality, data or programming, and
+                            I am open to on-site, hybrid or remote opportunities.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h2>Career Objective</h2>
+                        <article>
+                            <p>
+                                To join an internship where I can contribute with organization, technical analysis,
+                                process discipline and fast learning. I am especially interested in analytical
+                                chemistry, mining support, sample preparation, quality control, automation, data
+                                analysis and Python/backend development opportunities.
+                            </p>
+                        </article>
+                    </section>
+
+                    <section>
+                        <h2>Experience</h2>
+
+                        <article>
+                            <h3>Sample Preparation and Analysis Intern</h3>
+                            <p><em>SGS Geosol</em></p>
+                            <span>Sep 2023 - Sep 2025</span>
+                            <ul>
+                                <li>Worked in a structured laboratory routine focused on sample preparation and analysis.</li>
+                                <li>Performed weighing, digestion, dilution, titration, glassware preparation and analytical support tasks.</li>
+                                <li>Recorded process information and data in the CCLAS/LIMS system.</li>
+                                <li>Strengthened operational accuracy, process discipline and analytical reasoning.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Quality Control Intern</h3>
+                            <p><em>EasyIce</em></p>
+                            <span>Jul 2023 - Aug 2023</span>
+                            <ul>
+                                <li>Performed physicochemical analyses to verify product compliance.</li>
+                                <li>Prepared chemical solutions, recorded results and supported non-conformity identification.</li>
+                                <li>Followed Good Laboratory Practices and safety standards.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Graphic Design Assistant</h3>
+                            <p><em>Criativa Digital</em></p>
+                            <span>Jan 2023 - Jun 2023</span>
+                            <ul>
+                                <li>Supported the creation of layouts, banners, logos and visual materials.</li>
+                                <li>Used CorelDRAW and assisted with customer-facing and operational workflow tasks.</li>
+                                <li>Built complementary experience in visual communication, attention to detail and deadline-driven execution.</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section>
+                        <h2>Education</h2>
+
+                        <article>
+                            <h3>Bachelor's Degree in Technological Chemistry</h3>
+                            <p><em>Federal University of Minas Gerais (UFMG)</em></p>
+                            <span>2023 - Present</span>
+                            <ul>
+                                <li>Academic foundation in chemistry, physical chemistry, statistics, calculus, physics and scientific modeling.</li>
+                                <li>Training aligned with technical analysis, problem-solving and data interpretation.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Chemical Technician</h3>
+                            <p><em>Starbrasil - certification obtained through proficiency examination (CRQ)</em></p>
+                            <span>2025 - Completed</span>
+                        </article>
+
+                        <article>
+                            <h3>High School Diploma</h3>
+                            <p><em>Escola José Gabriel de Oliveira</em></p>
+                            <span>2018 - 2020</span>
+                        </article>
+                    </section>
+
+                    <section>
+                        <h2>Relevant Projects</h2>
+
+                        <article>
+                            <h3>Portfolio and Online Resume Website</h3>
+                            <ul>
+                                <li>Built and maintained a personal website to present profile, links, experience and projects.</li>
+                                <li>Used HTML, CSS, JavaScript and GitHub Pages for publishing and continuous iteration.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Python Web Scraping, Automation and Backend System</h3>
+                            <ul>
+                                <li>Developed data collection workflows with HTTP requests, parsing, persistence and modular organization.</li>
+                                <li>Practiced error handling, cookies/sessions, data integration and a backend structure inspired by FastAPI.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Full Stack and API Projects</h3>
+                            <ul>
+                                <li>Built applications combining frontend, backend, API consumption, interface logic and code organization.</li>
+                                <li>Studied Linux/VM deployment, cross-layer integration and web development workflow.</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Applied Computational Chemistry and Scientific Computing Studies</h3>
+                            <ul>
+                                <li>Reproduced Python notebooks focused on introductory quantum chemistry, DFT, SCF and vibrational analysis.</li>
+                                <li>Used Google Colab, NumPy, SciPy, Matplotlib and interpreted physicochemical results.</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section class="certifications">
+                        <h2>Courses and Continuing Education</h2>
+
+                        <article>
+                            <h3>Completed courses</h3>
+                            <ul>
+                                <li>Responsive Web Design - freeCodeCamp</li>
+                                <li>Data Analysis with Python - TIC em Trilhas</li>
+                                <li>Introduction to Quantum Computing - TIC em Trilhas</li>
+                                <li>Introduction to Python for Chemistry - Chemistry with Code</li>
+                                <li>Basic Computing Course - PowerPoint Computer School</li>
+                                <li>Foundational Training - Hackers do Bem</li>
+                                <li>Autonomous Instructor</li>
+                            </ul>
+                        </article>
+
+                        <article>
+                            <h3>Ongoing study tracks</h3>
+                            <ul>
+                                <li>Full Stack Developer Curriculum - freeCodeCamp</li>
+                                <li>Complete PostgreSQL Course! Updated v2026! - Udemy</li>
+                                <li>TensorFlow for Deep Learning Bootcamp - Udemy</li>
+                                <li>Learn Everything about Linux! Complete and Updated v2026! - Udemy</li>
+                                <li>Regular Expressions with Python 3 - Udemy</li>
+                                <li>Professional Ethical Hacking with Kali Linux v2026 - Udemy</li>
+                                <li>Pentesting and Hacking Websites and Web Applications from Zero - Udemy</li>
+                                <li>Web Security &amp; Bug Bounty: Learn Penetration Testing - Udemy</li>
+                                <li>Virtualization: Build Hacking and Cybersecurity Virtual Labs - Udemy</li>
+                                <li>Complete Ethical Hacking Bootcamp - Udemy</li>
+                                <li>Wireshark in Practice: Analyzing Network Attacks - Udemy</li>
+                                <li>Arduino for Beginners - Udemy</li>
+                                <li>Raspberry Pi for Beginners - Udemy</li>
+                                <li>Backend, Python and computer science roadmaps - Roadmap.sh and independent study</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section>
+                        <h2>Strengths</h2>
+                        <article>
+                            <ul>
+                                <li>Ability to move between laboratory/technical environments and computing environments.</li>
+                                <li>Solid reading of technical documentation in English and a strong continuous-learning routine.</li>
+                                <li>Hands-on experience with process discipline, records, quality control and reliability.</li>
+                                <li>Analytical, self-taught, disciplined profile with consistent improvement mindset.</li>
+                            </ul>
+                        </article>
+                    </section>
+                </div>
             </div>
         </main>
     </div>
+
     <footer id="contact">
         <div class="footer-content">
-            <p>&copy; 2026 Wigor Rodrigues. All rights reserved.</p>
-            <p>Email: <a href="mailto:rogiwoficial@gmail.com">rogiwoficial@gmail.com</a> | Phone: +55 31 98938-6069</p>
+            <p data-lang="pt">&copy; 2026 Wigor Rodrigues. Currículo online em português e inglês.</p>
+            <p data-lang="en" hidden>&copy; 2026 Wigor Rodrigues. Online resume available in Portuguese and English.</p>
+            <p>Email: <a href="mailto:rogiwoficial@gmail.com">rogiwigor@gmail.com</a> | Phone: +55 31 98938-6069</p>
             <p>
-                <a href="https://www.linkedin.com/in/wigorrodrigues" target="_blank"
-                    rel="noopener noreferrer">LinkedIn</a> |
+                <a href="https://www.linkedin.com/in/wigorrodrigues" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
                 <a href="https://github.com/Rogiw" target="_blank" rel="noopener noreferrer">GitHub</a> |
                 <a href="https://wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Website</a> |
                 <a href="https://resume.wigorrodrigues.com.br/" target="_blank" rel="noopener noreferrer">Resume</a>
             </p>
         </div>
     </footer>
+
     <script src="script.js" defer></script>
 </body>
 

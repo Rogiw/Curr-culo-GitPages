@@ -1,20 +1,43 @@
-const profileBtn = document.querySelector('.profile-btn');
-const sidebar = document.querySelector('.sidebar');
-const profileImg = document.querySelector('.profile-img');
-const sideimg = document.querySelector('.side-img')
+const profileBtn = document.querySelector(".profile-btn");
+const sideImg = document.querySelector(".side-img");
+const langButtons = document.querySelectorAll(".lang-btn");
 
+function focusProfile(event) {
+    if (!window.matchMedia("(max-width: 720px)").matches) {
+        return;
+    }
 
-function toggleSidebar(event) {
-    event.preventDefault(); // Prevenir o comportamento padrão do link
-    sidebar.classList.toggle('active');
-    profileBtn.classList.toggle('hide-img');
-
-     if (window.matchMedia("(max-width: 600px)").matches) {
-        // Assim nao fica cagado quando você esta em um pc, porque essa bosta puxa tudo, nao só o sidebar
-        sidebar.scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
+    event.preventDefault();
+    profileBtn.classList.toggle("hide-img");
+    document.querySelector("#profile")?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-profileBtn.addEventListener('click', toggleSidebar)
-sideimg.addEventListener('click', toggleSidebar)
+function setLanguage(lang) {
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
 
+    document.querySelectorAll("[data-lang]").forEach((element) => {
+        element.hidden = element.dataset.lang !== lang;
+    });
+
+    document.querySelectorAll(".resume-panel[data-lang]").forEach((panel) => {
+        panel.hidden = panel.dataset.lang !== lang;
+    });
+
+    langButtons.forEach((button) => {
+        button.classList.toggle("active", button.dataset.setLang === lang);
+    });
+
+    window.localStorage.setItem("resume-language", lang);
+}
+
+profileBtn?.addEventListener("click", focusProfile);
+sideImg?.addEventListener("click", () => {
+    document.querySelector("#profile")?.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+langButtons.forEach((button) => {
+    button.addEventListener("click", () => setLanguage(button.dataset.setLang));
+});
+
+const savedLanguage = window.localStorage.getItem("resume-language");
+setLanguage(savedLanguage === "en" ? "en" : "pt");
